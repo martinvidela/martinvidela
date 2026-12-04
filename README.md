@@ -12,7 +12,7 @@
 🤖 AI toolbox
 <p align="center"> <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" /> <img src="https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" /> <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub_Copilot-24292F?style=for-the-badge&logo=githubcopilot&logoColor=white" /> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" /> </p>
 📊 GitHub stats
-<p align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=martinvidela&show_icons=true&hide_border=true&theme=tokyonight" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=martinvidela&layout=compact&hide_border=true&theme=tokyonight" /> </p> <p align="center"> <img src="https://streak-stats.demolab.com?user=martinvidela&hide_border=true&theme=tokyonight" /> </p> <div align="center">
+<p align="center"> </p> <p align="center"> <img src="https://streak-stats.demolab.com?user=martinvidela&hide_border=true&theme=tokyonight" /> </p> <div align="center">
 
 ⭐ Thanks for stopping by! ⭐
 
