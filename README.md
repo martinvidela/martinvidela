@@ -1,45 +1,19 @@
-<div align="center">
-<h1 align="center"> Hello, there!👋</h1>
+<div align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=F0A04B&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Mart%C3%ADn+%F0%9F%91%8B;Frontend+Developer+%E2%9A%9B%EF%B8%8F+React+%2B+TypeScript;Systems+Engineering+student+%40+UTN;Shipping+faster+with+AI+agents+%F0%9F%A4%96" alt="Typing SVG" /> <p> <a href="https://www.linkedin.com/in/martin-videla-frontdev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="https://martin-videla-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a> <a href="mailto:martinvidelacontacto@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a> <img src="https://img.shields.io/badge/Open_to_work-2EA043?style=for-the-badge&logo=rocket&logoColor=white" /> </p> </div>
+🧑‍💻 About me
+📍 Rosario, Argentina · open to on-site in Rosario or remote
+⚛️ 3+ years building front-ends with React, Next.js & TypeScript
+📈 Built the front-end of a crypto exchange with real-time prices over WebSockets (Binance & Coinbase)
+🎥 Built people-counting dashboards for an airport using camera-based detection
+🤖 I work with AI agents every day: Claude Code, Google Antigravity, Cursor
+🎓 Studying Information Systems Engineering at UTN
+💬 Ask me about React, state management, real-time UIs or AI-assisted dev
+🛠️ Tech stack
+<p align="center"> <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,tailwind,sass,styledcomponents,bootstrap,html,css,vite&perline=12" /> </p> <p align="center"> <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,python,git,github,gitlab,bitbucket,vscode&perline=12" /> </p>
+🤖 AI toolbox
+<p align="center"> <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" /> <img src="https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" /> <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub_Copilot-24292F?style=for-the-badge&logo=githubcopilot&logoColor=white" /> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" /> </p>
+📊 GitHub stats
+<p align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=martinvidela&show_icons=true&hide_border=true&theme=tokyonight" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=martinvidela&layout=compact&hide_border=true&theme=tokyonight" /> </p> <p align="center"> <img src="https://streak-stats.demolab.com?user=martinvidela&hide_border=true&theme=tokyonight" /> </p> <div align="center">
+
+⭐ Thanks for stopping by! ⭐
+
 </div>
- 
-<p> Hi! My name's Martin, i'm 25yo programmer from Argentina. I enjoy exploring new technologies and I'm always trying to improve myself and my career. </p>
-
-
-<h2 align='center' >My skills :hocho:</h2>
-
-
-Frontend:
-
-  ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-  ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-  ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-  ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white)
-  ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-  ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-  ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-  ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-  ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-  ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-  ![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white)
-  ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white)
-
-
-Extra softwares!
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white)
-<hr>
-
-- English Level: B2
-- Currently working in BitBucket.
-
-  <p align='center' >
-    <img height='50%' width='auto' src='https://github-readme-stats.vercel.app/api/top-langs/?username=martinvidela&hide_progress=true&theme=gruvbox'>
-  </p>
-
-
-<h3 align="center"> Email: martinvidelacontacto@gmail.com</h3>
-  
-<h3 align="center"> Portfolio: https://martinvidela-portfolio.vercel.app</h3>
