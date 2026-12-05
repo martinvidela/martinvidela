@@ -7,7 +7,8 @@
 🤖 I work with AI agents every day: Claude Code, Google Antigravity, Cursor
 🎓 Studying Information Systems Engineering at UTN
 💬 Ask me about React, state management, real-time UIs or AI-assisted dev
-🛠️ Tech stack
+🛠️ 
+<br/>
 <p align="center"> <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,tailwind,sass,styledcomponents,bootstrap,html,css,vite&perline=12" /> </p> <p align="center"> <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,python,git,github,gitlab,bitbucket,vscode&perline=12" /> </p>
 🤖 AI toolbox
 <p align="center"> <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" /> <img src="https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" /> <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub_Copilot-24292F?style=for-the-badge&logo=githubcopilot&logoColor=white" /> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" /> </p>
